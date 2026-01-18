@@ -1,0 +1,6 @@
+build/
+log/
+install/
+
+chapt2_ws/src/demo_cpp_pkg/include/cpp-httplib/
+src/Floating-base-trajectory-optimization/
